@@ -31,3 +31,20 @@ El texto proporciona información sobre la importancia de ajustar los hiperpará
 
 ## Tarea
 La tarea para el día de mañana es crear una red neuronal y experimentar con diferentes hiperparámetros para optimizar su funcionamiento.
+# 2025-09-06
+
+## Introducción
+En esta clase se discutió sobre la importancia de los hiperparámetros en el entrenamiento de redes neuronales y cómo afectan al proceso de aprendizaje.
+
+## Resumen del contenido
+El texto analizado destaca que los hiperparámetros son elementos que no podemos modificar y que se guardan en el aprendizaje de la red. Estos hiperparámetros incluyen la cantidad de capas, el learning rate, la función de activación, el batch size y las épocas. Además, se menciona que el objetivo principal es lograr que la red neuronal aprenda y que se ajuste al proceso de los datos. Se hace hincapié en la importancia de actualizar los pesos de la red en función de las observaciones del batch.
+
+## Tareas futuras
+La tarea propuesta para la siguiente clase es la creación de una red neuronal y la experimentación con diferentes hiperparámetros para comprender su impacto en el proceso de entrenamiento.
+
+## Conclusiones
+Se destaca que comprender y ajustar adecuadamente los hiperparámetros de una red neuronal es fundamental para lograr un buen rendimiento y eficacia en el proceso de aprendizaje.
+
+## Referencias
+- Documentación proporcionada en clase.
+- Material de lectura recomendado sobre hiperparámetros en redes neuronales.
